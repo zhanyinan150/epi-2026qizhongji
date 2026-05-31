@@ -1,0 +1,52 @@
+# ======================
+# Keil MDK-ARM Build Artifacts
+# ======================
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.lnp
+*.map
+*.dep
+*.iex
+*.lst
+*.htm
+*.build_log.htm
+
+# Linker script backup
+*_sct.Bak
+
+# ======================
+# Keil MDK-ARM User Settings (machine-specific)
+# ======================
+*.uvguix.*
+# Keep project structure, ignore user options (may contain local paths)
+# *.uvoptx  — uncomment if you want to ignore user options too
+
+# Event Recorder stub
+*.scvd
+
+# ======================
+# VS Code / IDE
+# ======================
+.vscode/
+*.log
+*.log.lock
+
+# ======================
+# Claude Code (local settings)
+# ======================
+.claude/
+
+# ======================
+# OS Generated Files
+# ======================
+.DS_Store
+Desktop.ini
+Thumbs.db
+
+# ======================
+# Debug Configurations (user-specific)
+# ======================
+*.dbgconf
